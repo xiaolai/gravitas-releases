@@ -15,7 +15,7 @@ Gravitas pairs a native SwiftUI/AppKit macOS client with a local Go host daemon 
 | **[Setup Runbook (Human & AI-Agent Ready)](docs/SETUP.md)** | Homebrew & DMG install, macOS TCC/Firewall checks, multi-account `agy` Keychain slots, **Pro/Ultra developer API key acquisition**, multi-engine setup (`codex`, `claude`, `grok`, `agy`), Voice STT/TTS, mobile QR pairing, and in-app Auto-Update |
 | **[Legion 13 Agentic Team & Board](docs/LEGION_13.md)** | Single-session multi-project model, specialist roster (`Orchestrator / CTO / Lead Engineer / Fast Executor / Ops / Auditor`), Proof-Carrying Kernel (`pcak-plugin`), `.wt/` worktree isolation, and live Board sidecar |
 | **[Mochie Voice Coach Sidecar](docs/MOCHIE_VOICE_COACH.md)** | Installing & running the flagship Mochie English Voice Coach plugin inside Gravitas, `ffmpeg` setup, Gemini/OpenAI developer API keys, live voice shadowing, and troubleshooting |
-| **[Changelog](CHANGELOG.md)** | Public release history (`v0.3.2`, `v0.3.1`, `v0.3.0`) |
+| **[Changelog](CHANGELOG.md)** | Public release history (`v0.3.3`, `v0.3.2`, `v0.3.1`, `v0.3.0`) |
 | **[Privacy Policy](PRIVACY.md)** | Local-first privacy guarantees (zero telemetry, zero developer relays) |
 
 ---
@@ -64,11 +64,11 @@ brew install --cask xiaolai/tap/gravitas
 
 Installs the universal signed & Apple-notarized **`Gravitas.app`** into `/Applications` and links the bundled `gravitas` CLI onto your `PATH`. Supports automatic updates via `Gravitas → Check for Updates…` or `brew upgrade --cask gravitas`.
 
-### Direct Downloads (`v0.3.2`)
+### Direct Downloads (`v0.3.3`)
 
-- **macOS (Universal Signed & Notarized DMG):** [Download `Gravitas-0.3.2.dmg`](https://github.com/xiaolai/gravitas-releases/releases/latest)
-- **Android (Signed APK):** [Download `Gravitas-0.3.2-android.apk`](https://github.com/xiaolai/gravitas-releases/releases/latest)
-- **PCAK / Legion 13 Plugin Bundle:** [Download `pcak-plugin-0.3.2.zip`](https://github.com/xiaolai/gravitas-releases/releases/latest)
+- **macOS (Universal Signed & Notarized DMG):** [Download `Gravitas-0.3.3.dmg`](https://github.com/xiaolai/gravitas-releases/releases/latest)
+- **Android (Signed APK):** [Download `Gravitas-0.3.3-android.apk`](https://github.com/xiaolai/gravitas-releases/releases/latest)
+- **PCAK / Legion 13 Plugin Bundle:** [Download `pcak-plugin-0.3.3.zip`](https://github.com/xiaolai/gravitas-releases/releases/latest)
 - **iOS & iPadOS:** Apple App Store *(link published once live — includes an offline Demo Workspace)*
 - **Checksums:** Every release includes `.sha256` files and `SHA256SUMS.txt` on the [Releases page](https://github.com/xiaolai/gravitas-releases/releases/latest).
 
